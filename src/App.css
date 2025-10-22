@@ -1,0 +1,9 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 75vh;
+  margin: 0;
+  background-color: #ffffff;
+  padding-top: 200px;
+}
